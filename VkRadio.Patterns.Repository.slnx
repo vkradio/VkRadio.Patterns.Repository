@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../VkRadio.Patterns.Guards/VkRadio.Patterns.Guards.csproj" />
+  <Project Path="../VkRadio.Patterns.Specification/Specification/VkRadio.Patterns.Specification.csproj" />
+  <Project Path="Repository.EfCore/VkRadio.Patterns.Repository.EfCore.csproj" Id="44357d72-5871-4e8c-bcb7-c3bfd7ae0e01" />
+  <Project Path="Repository/VkRadio.Patterns.Repository.csproj" />
+</Solution>

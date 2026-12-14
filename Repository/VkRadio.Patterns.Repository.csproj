@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\VkRadio.Patterns.Guards\VkRadio.Patterns.Guards.csproj" />
+    <ProjectReference Include="..\..\VkRadio.Patterns.Specification\Specification\VkRadio.Patterns.Specification.csproj" />
+  </ItemGroup>
+
+</Project>
